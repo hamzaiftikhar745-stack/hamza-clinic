@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Hamza Clinic to request an appointment, choose a doctor, and submit your healthcare concern online.">
+    <title>Contact Hamza Clinic | Book an Appointment</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header" role="banner">
+        <nav class="navbar container" aria-label="Primary navigation">
+            <a href="home.html" class="brand" aria-label="Hamza Clinic home">
+                <span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-heart-pulse"></i></span>
+                <span class="brand-name">Hamza Clinic <small>Healthcare Center</small></span>
+            </a>
+            <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Toggle navigation menu">
+            <label class="menu-toggle" for="nav-toggle" aria-label="Open navigation menu"><i class="fa-solid fa-bars"></i></label>
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a class="" href="home.html">Home</a></li>
+                    <li><a class="" href="about.html">About Us</a></li>
+                    <li class="has-dropdown"><a class="" href="service.html" aria-haspopup="true">Our Services <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+                        <ul class="dropdown-menu" aria-label="Service links">
+                            <li><a href="service.html#primary-care">Primary Care</a></li>
+                            <li><a href="service.html#diagnostics">Diagnostics</a></li>
+                            <li><a href="service.html#specialty-care">Specialty Care</a></li>
+                        </ul>
+                    </li>
+                    <li><a class="" href="team.html">Our Team</a></li>
+                    <li><a class="active" href="contact.html">Contact Us</a></li>
+                </ul>
+                <a class="btn btn-primary nav-cta" href="contact.html">Book Appointment</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero" aria-labelledby="contact-title">
+            <img src="image/bg_3.jpg" alt="Healthcare professionals in a bright clinical setting">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb"><a href="home.html">Home</a><span>/</span><span>Contact Us</span></nav>
+                <h1 id="contact-title">Request an appointment with confidence</h1>
+                <p>Share your details, preferred doctor, and health concern. The existing appointment email integration remains connected.</p>
+            </div>
+        </section>
+
+        <section class="section bg-surface" aria-labelledby="appointment-title">
+            <div class="container contact-layout">
+                <aside class="contact-panel" aria-label="Clinic contact details">
+                    <article class="contact-card"><div class="icon-box"><i class="fa-solid fa-phone-volume"></i></div><div><h2 class="h4">Emergency contact</h2><p><a href="tel:+923447471248">+92 344-7471-248</a></p></div></article>
+                    <article class="contact-card"><div class="icon-box"><i class="fa-solid fa-location-dot"></i></div><div><h2 class="h4">Clinic address</h2><p>200, D-block, Green lane USA</p></div></article>
+                    <article class="contact-card"><div class="icon-box"><i class="fa-solid fa-envelope-open-text"></i></div><div><h2 class="h4">Email support</h2><p><a href="mailto:docmed@contact.com">docmed@contact.com</a></p></div></article>
+                    <article class="contact-card"><div class="icon-box"><i class="fa-regular fa-clock"></i></div><div><h2 class="h4">Appointment hours</h2><p>Monday-Wednesday, 9:00 AM</p></div></article>
+                </aside>
+
+                <form action="/submit-contact" method="POST">
+                    <span class="eyebrow">Appointment form</span>
+                    <h2 id="appointment-title">Tell us how we can help</h2>
+                    <p>All fields marked as required use the original appointment submission logic and send through the existing SMTPJS setup.</p>
+                    <div class="form-grid">
+                        <div class="form-field"><label for="name">Full Name</label><input type="text" placeholder="Enter Name" required id="name" autocomplete="name"></div>
+                        <div class="form-field"><label for="email">Email Address</label><input type="email" placeholder="Enter Email" required id="email" autocomplete="email"></div>
+                        <div class="form-field"><label for="doctor">Doctor Name</label><input type="text" placeholder="Enter Doctor Name" required id="doctor" autocomplete="off"></div>
+                        <div class="form-field"><label for="number">Phone Number</label><input type="tel" placeholder="Enter Phone #" required id="number" autocomplete="tel"></div>
+                        <div class="form-field full"><label for="date">Preferred Appointment Date</label><input type="date" placeholder="Enter Appointment" required id="date"></div>
+                        <div class="form-field full"><label for="message">Health Concern</label><textarea name="message" id="message" cols="30" rows="8" placeholder="Enter Your Problem" required></textarea></div>
+                    </div>
+                    <button type="submit" id="btn" class="btn btn-primary btn-block">Submit Appointment Request</button>
+                    <p class="form-note">Your request will be sent to the clinic team for appointment follow-up.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container footer-grid">
+            <div>
+                <a href="home.html" class="brand footer-brand" aria-label="Hamza Clinic home">
+                    <span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-heart-pulse"></i></span>
+                    <span class="brand-name">Hamza Clinic <small>Healthcare Center</small></span>
+                </a>
+                <p>Modern medical care built on trust, expertise, safety, and patient comfort.</p>
+                <div class="social-links" aria-label="Social links">
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+            <div><h3>Departments</h3><ul class="footer-links"><li><a href="service.html">Eye Care</a></li><li><a href="service.html">Skin Care</a></li><li><a href="service.html">Pathology</a></li><li><a href="service.html">Medicine</a></li><li><a href="service.html">Dental</a></li></ul></div>
+            <div><h3>Useful Links</h3><ul class="footer-links"><li><a href="home.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="service.html">Services</a></li><li><a href="team.html">Team</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+            <div><h3>Contact</h3><p>200, D-block, Green lane USA<br><a href="tel:+103674678934">+10 367 467 8934</a><br><a href="mailto:docmed@contact.com">docmed@contact.com</a></p></div>
+        </div>
+        <div class="container footer-bottom"><span>© 2026 Hamza Clinic. All rights reserved.</span><div class="footer-legal"><a href="contact.html">Appointments</a><a href="service.html">Services</a></div></div>
+    </footer>
+
+    <script src="https://smtpjs.com/v3/smtp.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script>
+        const appointmentForm = document.getElementById('appointment-form');
+        const btn = document.getElementById('btn');
+
+        appointmentForm.addEventListener('submit', function(e){
+            e.preventDefault();
+
+            if (!appointmentForm.checkValidity()) {
+                appointmentForm.reportValidity();
+                return;
+            }
+
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const doctor = document.getElementById('doctor').value;
+            const number = document.getElementById('number').value;
+            const date = document.getElementById('date').value;
+            const message = document.getElementById('message').value;
+            const body = 'name: ' + name + '<br/> email: ' + email + '<br/> doctor:' + doctor + '<br/> number:' + number + '<br/> date:' + date + '<br/> problem:' + message;
+
+            btn.disabled = true;
+            btn.textContent = 'Submitting...';
+
+            Email.send({
+                SecureToken : "c817f222-0dc1-428e-9dcb-4c256295f50f",
+                To : 'akzclinic1@gmail.com',
+                From : "akzclinic1@gmail.com",
+                Subject : "contact message",
+                Body : body
+            }).then(function(message){
+                btn.disabled = false;
+                btn.textContent = 'Submit Appointment Request';
+                if(message == "OK") {
+                    Swal.fire({
+                        title: "Good job!",
+                        text: "Your Appointment Has Successfully Submitted!",
+                        icon: "success"
+                    });
+                    appointmentForm.reset();
+                } else {
+                    Swal.fire({
+                        title: "Submission issue",
+                        text: "Please try again or contact the clinic directly.",
+                        icon: "error"
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

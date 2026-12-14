@@ -18,7 +18,7 @@ mongoose.connect(dbURI, { family: 4 }) // <--- Yahan family: 4 add kiya hai
 // ==========================================
 // 2. MIDDLEWARES & STATIC FILES
 // ==========================================
-app.use(express.static(path.join(__dirname, 'PUBLIC')));
+app.use(express.static(path.join(__dirname)));
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
 
@@ -160,5 +160,4 @@ app.post('/submit-contact', async (req, res) => {
 // ==========================================
 // 5. SERVER START
 // ==========================================
-const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
